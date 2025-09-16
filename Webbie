@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My First Website</title>
+  <style>
+    body {
+      font-family: Ghastly panic, sans-serif;
+      background: #A94064;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 {
+      color: #FFC1CC;
+    }
+    p {
+      color: #333;
+    }
+    button {
+      background: #FC6C85;
+      border: none;
+      padding: 10px 20px;
+      color: white;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #DE5D83;
+    }
+  </style>
+</head>
+<body>
+  <h1>Hello, YOU PEASANTS!</h1>
+  <p>I AM THE SIGMA</p>
+  <button onclick="alert('You are a fanum tax')">I am sigma</button>
+</body>
+</html>
